@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Label de Musique - Accueil</title>
+    <link rel="stylesheet" href="static/Style.css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Label Music</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link">Accueil</a></li>
+                <li><a href="#label" class="nav-link">Le Label</a></li>
+                <li><a href="#artistes" class="nav-link">Artistes</a></li>
+                <li><a href="#equipes" class="nav-link">Équipes</a></li>
+                <li><a href="#actualites" class="nav-link">Actualités</a></li>
+                <li><a href="#programmes" class="nav-link">Programmes</a></li>
+                <li><a href="#nominations" class="nav-link">Nominations</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="connexion.php" class="nav-link">Connexion</a></li>
+                <li><a href="inscription.php" class="nav-link">Inscription</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="section">
+        <div class="container">
+            <div class="hero">
+                <h1>Bienvenue sur notre Label de Musique</h1>
+                <p>Découvrez notre passion pour la musique et nos artistes talentueux</p>
+                <div class="hero-buttons">
+                    <a href="#artistes" class="btn btn-primary">Découvrir nos artistes</a>
+                    <a href="#contact" class="btn btn-secondary">Nous contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Le Label -->
+    <section id="label" class="section">
+        <div class="container">
+            <h2>Le Label</h2>
+            <div class="label-content">
+                <div class="label-presentation">
+                    <h3>Notre Mission</h3>
+                    <p>Promouvoir les talents émergents et accompagner les artistes dans leur développement artistique et professionnel.</p>
+                </div>
+                <div class="label-team">
+                    <h3>Notre Équipe</h3>
+                    <div class="team-grid" id="teamGrid">
+                        <!-- L'équipe sera chargée dynamiquement -->
+                    </div>
+                </div>
+                <div class="label-history">
+                    <h3>Notre Histoire</h3>
+                    <p>L'histoire de notre label, depuis sa création jusqu'à aujourd'hui.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Artistes -->
+    <section id="artistes" class="section">
+        <div class="container">
+            <h2>Nos Artistes</h2>
+            <div class="filters-container" id="genreFilters"></div>
+            <div class="artistes-grid" id="artistesGrid">
+                <!-- Les artistes seront chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Équipes -->
+    <section id="equipes" class="section">
+        <div class="container">
+            <h2>Nos Équipes</h2>
+            <div class="equipes-content" id="equipesContent">
+                <!-- Les équipes seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Actualités -->
+    <section id="actualites" class="section">
+        <div class="container">
+            <h2>Actualités</h2>
+            <div class="actualites-grid" id="actualitesGrid">
+                <!-- Actualités seront chargées dynamiquement -->
+            </div>
+            <div class="social-links">
+                <h3>Suivez-nous</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Programmes de Soirée -->
+    <section id="programmes" class="section">
+        <div class="container">
+            <h2>Programmes de Soirée</h2>
+            <div class="programmes-grid" id="programmesGrid">
+                <!-- Programmes seront chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Nominations -->
+    <section id="nominations" class="section">
+        <div class="container">
+            <h2>Nominations</h2>
+            <div class="nominations-content" id="nominationsContent">
+                <!-- Nominations seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horaires d'ouverture</h4>
+                            <p>Lundi - Vendredi: 9h - 18h</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>123 Rue de la Musique, 75000 Paris</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Formulaire de contact</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nom" name="nom" placeholder="Nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Adresse e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Votre message" rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="static/script.js/script.js"></script>
+</body>
+</html>
